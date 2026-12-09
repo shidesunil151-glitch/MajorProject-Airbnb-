@@ -18,7 +18,8 @@ const User = require("./models/User.js");
 const listingsRouter = require("./routes/listings.js");
 const reviewsRouter = require("./routes/reviews.js");
 const usersRouter = require("./routes/users.js");
-const dbUrl = process.env.ATLUS_URL;
+// const dbUrl = process.env.ATLUS_URL;
+const dbUrl = "mongodb://127.0.0.1:27017/wanderlust";
 
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));

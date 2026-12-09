@@ -5,7 +5,6 @@ const geocodingClient = mbxGeocoding({ accessToken: mapTokan });
 
 module.exports.index = async (req, res) => {
     let allListings = await Listing.find({});
-    // res.send(allListings);
     res.render("listings/index.ejs", { allListings });
 }
 
@@ -41,7 +40,6 @@ module.exports.createListing = async (req, res) => {
     newListing.image = { url, filename };
     newListing.geometry = geocode.body.features[0].geometry;
     let savedListing = await newListing.save();
-    console.log(savedListing);
 
     req.flash("success", "New Listing Created");
     res.redirect("/listings");

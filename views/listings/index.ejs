@@ -36,11 +36,61 @@
         margin-left: 2rem;
         display: flex;
         align-items: center;
+
+        /* position: absolute;
+        top: 7rem;
+        left: 66.7rem;
+         */
     }
+
+    /* --------------------------------- */
+    #filters {
+  display: flex;
+  align-items: center;
+}
+
+#category {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  
+  border: 1px solid black;
+  border-radius: 25px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 2rem;
+  height: 5rem;
+  padding-left: 2rem;
+  width: 62rem;
+}
+
+#category::-webkit-scrollbar {
+  display: none; 
+}
+
+.filter {
+  flex-shrink: 0;
+  text-align: center;
+  opacity: 0.7;
+  cursor: pointer;
+}
+
+.filter:hover {
+  opacity: 1;
+}
+
+.filter p {
+  font-size: 0.8rem;
+  margin-bottom: 0;
+}
+
 </style>
 
 <body>
     <div id="filters">
+        <div id="category">
         <div class="filter">
             <div><i class="fa-solid fa-fire"></i></div>
             <p>Trending</p>
@@ -91,6 +141,7 @@
         <div class="filter">
             <div><i class="fa-solid fa-igloo"></i></div>
             <p>Domes</p>
+        </div>
         </div>
  
             <div class="tax-toggle">
