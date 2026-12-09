@@ -28,5 +28,4 @@ navbarToggler.addEventListener('click', () => {
 
   navbar.classList.toggle("navbar-mb");
 
-  console.log("CLICKED");
 });

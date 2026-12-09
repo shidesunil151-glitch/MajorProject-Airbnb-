@@ -43,6 +43,10 @@
          */
     }
 
+    .add-margin {
+        margin-top: 90px;
+    }
+
     /* --------------------------------- */
     #filters {
   display: flex;
@@ -50,6 +54,7 @@
 }
 
 #category {
+    overflow-y: hidden;
   display: flex;
   align-items: center;
   gap: 2rem;
@@ -64,6 +69,7 @@
   height: 5rem;
   padding-left: 2rem;
   width: 62rem;
+
 }
 
 #category::-webkit-scrollbar {
@@ -85,6 +91,8 @@
   font-size: 0.8rem;
   margin-bottom: 0;
 }
+
+
 
 </style>
 
@@ -180,6 +188,8 @@ id="flexSwitchCheckDefault"/>
 
 <script>
     let taxSwitch = document.getElementById("flexSwitchCheckDefault");
+    let navIcon = document.getElementsByClassName("navbar-toggler-icon");
+    let filters = document.getElementById("filters");
 
     taxSwitch.addEventListener("click" , ()=>{
         let taxinfo = document.getElementsByClassName("tax-info");
@@ -192,4 +202,10 @@ id="flexSwitchCheckDefault"/>
             }
         }
     });
+
+   
+
+   
+
+
 </script>
