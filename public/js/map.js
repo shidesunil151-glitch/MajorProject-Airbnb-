@@ -18,3 +18,4 @@ const marker = new mapboxgl.Marker({
     .setMaxWidth("300px"))
     .addTo(map);
   
+   

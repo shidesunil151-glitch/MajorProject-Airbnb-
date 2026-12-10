@@ -111,6 +111,16 @@ body {
 }
 
 
+/* Optional addition to your CSS file */
+@media (max-width: 576px) {
+  .show-img {
+    height: 250px !important;
+  }
+  #map {
+    height: 250px !important;
+  }
+}
+
 
 /* ------------------------------------------------------------------------------- */
  
