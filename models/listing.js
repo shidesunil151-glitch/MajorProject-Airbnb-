@@ -47,7 +47,7 @@ const listingSchema = mongoose.Schema({
     },
     category: {
         type: [String], 
-        enum: ["Trending", "Rooms", "Iconic City", "Mountains", "Castles", "Amazing Pools", "Camping", "Farms", "Arctic", "Boats", "Domes"], 
+        enum: ["ALL","Trending", "Rooms", "Iconic City", "Mountains", "Castles", "Amazing Pools", "Camping", "Farms", "Arctic", "Boats", "Domes"], 
         required : true
     }
 }) ;

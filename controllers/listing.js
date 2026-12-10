@@ -6,7 +6,7 @@ const geocodingClient = mbxGeocoding({ accessToken: mapTokan });
 module.exports.index = async (req, res) => {
     const {category} = req.query;
     let allListings;
-    if (category.category) {
+    if (!(category)) {
          allListings = await Listing.find({});
     }
     else {

@@ -1,4 +1,3 @@
-
 const sampleListings = [
   {
     title: "Cozy Beachfront Cottage",
@@ -16,6 +15,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-118.7798, 34.0259],
     },
+    category: ["ALL", "Trending", "Rooms"],
   },
   {
     title: "Modern Loft in Downtown",
@@ -33,6 +33,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-74.0060, 40.7128],
     },
+    category: ["ALL", "Iconic City", "Rooms"],
   },
   {
     title: "Mountain Retreat",
@@ -50,6 +51,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-106.8175, 39.1911],
     },
+    category: ["ALL", "Mountains", "Camping"],
   },
   {
     title: "Historic Villa in Tuscany",
@@ -67,6 +69,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [11.2558, 43.7696],
     },
+    category: ["ALL", "Iconic City", "Farms", "Trending"],
   },
   {
     title: "Secluded Treehouse Getaway",
@@ -84,6 +87,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-122.6784, 45.5152],
     },
+    category: ["ALL", "Camping", "Trending"],
   },
   {
     title: "Beachfront Paradise",
@@ -101,6 +105,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-86.8515, 21.1619],
     },
+    category: ["ALL", "Amazing Pools", "Trending"],
   },
   {
     title: "Rustic Cabin by the Lake",
@@ -118,6 +123,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-120.0324, 39.0968],
     },
+    category: ["ALL", "Mountains", "Camping", "Boats"],
   },
   {
     title: "Luxury Penthouse with City Views",
@@ -135,6 +141,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-118.2437, 34.0522],
     },
+    category: ["ALL", "Iconic City", "Trending", "Rooms"],
   },
   {
     title: "Ski-In/Ski-Out Chalet",
@@ -152,6 +159,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [7.2280, 46.0960],
     },
+    category: ["ALL", "Mountains", "Arctic"],
   },
   {
     title: "Safari Lodge in the Serengeti",
@@ -169,6 +177,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [34.8333, -2.3333],
     },
+    category: ["ALL", "Camping", "Trending"],
   },
   {
     title: "Historic Canal House",
@@ -186,6 +195,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [4.9041, 52.3676],
     },
+    category: ["ALL", "Iconic City", "Boats", "Rooms"],
   },
   {
     title: "Private Island Retreat",
@@ -203,6 +213,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [178.0650, -17.7134],
     },
+    category: ["ALL", "Trending", "Amazing Pools", "Boats"],
   },
   {
     title: "Charming Cottage in the Cotswolds",
@@ -220,6 +231,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-1.9000, 51.8000],
     },
+    category: ["ALL", "Farms", "Rooms"],
   },
   {
     title: "Historic Brownstone in Boston",
@@ -237,6 +249,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-71.0589, 42.3601],
     },
+    category: ["ALL", "Iconic City", "Rooms"],
   },
   {
     title: "Beachfront Bungalow in Bali",
@@ -254,6 +267,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [115.1889, -8.4095],
     },
+    category: ["ALL", "Amazing Pools", "Trending"],
   },
   {
     title: "Mountain View Cabin in Banff",
@@ -271,6 +285,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-115.5708, 51.1784],
     },
+    category: ["ALL", "Mountains", "Arctic"],
   },
   {
     title: "Art Deco Apartment in Miami",
@@ -288,6 +303,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-80.1918, 25.7617],
     },
+    category: ["ALL", "Iconic City", "Rooms", "Trending"],
   },
   {
     title: "Tropical Villa in Phuket",
@@ -305,6 +321,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [98.3381, 7.8804],
     },
+    category: ["ALL", "Amazing Pools", "Trending"],
   },
   {
     title: "Historic Castle in Scotland",
@@ -322,6 +339,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-4.5000, 57.5000],
     },
+    category: ["ALL", "Castles", "Mountains"],
   },
   {
     title: "Desert Oasis in Dubai",
@@ -339,6 +357,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [55.2708, 25.2048],
     },
+    category: ["ALL", "Amazing Pools", "Iconic City", "Domes"],
   },
   {
     title: "Rustic Log Cabin in Montana",
@@ -356,6 +375,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-110.3626, 46.8797],
     },
+    category: ["ALL", "Mountains", "Camping", "Farms"],
   },
   {
     title: "Beachfront Villa in Greece",
@@ -373,6 +393,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [25.3289, 37.4467],
     },
+    category: ["ALL", "Amazing Pools", "Trending"],
   },
   {
     title: "Eco-Friendly Treehouse Retreat",
@@ -390,6 +411,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-84.0907, 9.9281],
     },
+    category: ["ALL", "Camping", "Domes", "Farms"],
   },
   {
     title: "Historic Cottage in Charleston",
@@ -407,6 +429,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-79.9311, 32.7765],
     },
+    category: ["ALL", "Iconic City", "Rooms"],
   },
   {
     title: "Modern Apartment in Tokyo",
@@ -424,6 +447,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [139.6917, 35.6895],
     },
+    category: ["ALL", "Iconic City", "Rooms", "Trending"],
   },
   {
     title: "Lakefront Cabin in New Hampshire",
@@ -441,6 +465,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-71.5724, 43.1939],
     },
+    category: ["ALL", "Mountains", "Camping", "Boats"],
   },
   {
     title: "Luxury Villa in the Maldives",
@@ -458,6 +483,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [73.5093, 4.1755],
     },
+    category: ["ALL", "Amazing Pools", "Boats", "Trending"],
   },
   {
     title: "Ski Chalet in Aspen",
@@ -475,6 +501,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-106.8175, 39.1911],
     },
+    category: ["ALL", "Mountains", "Arctic"],
   },
   {
     title: "Secluded Beach House in Costa Rica",
@@ -492,6 +519,7 @@ const sampleListings = [
       type: "Point",
       coordinates: [-84.0907, 9.9281],
     },
+    category: ["ALL", "Trending", "Rooms"],
   },
 ];
 
