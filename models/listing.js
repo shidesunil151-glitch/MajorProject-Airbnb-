@@ -1,6 +1,7 @@
 const mongoose = require('mongoose');
 const { Schema } = require("mongoose");
 const Review = require("./Review.js");
+const { required } = require('joi');
 
 
 const listingSchema = mongoose.Schema({
@@ -42,8 +43,13 @@ const listingSchema = mongoose.Schema({
     coordinates: {
       type: [Number],
       required: true
+    },
+    },
+    category: {
+        type: [String], 
+        enum: ["Trending", "Rooms", "Iconic City", "Mountains", "Castles", "Amazing Pools", "Camping", "Farms", "Arctic", "Boats", "Domes"], 
+        required : true
     }
-  }
 }) ;
 
 listingSchema.post("findOneAndDelete", async (listing) => {

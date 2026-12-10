@@ -4,7 +4,14 @@ const mapTokan = process.env.MAP_TOKAN;
 const geocodingClient = mbxGeocoding({ accessToken: mapTokan });
 
 module.exports.index = async (req, res) => {
-    let allListings = await Listing.find({});
+    const {category} = req.query;
+    let allListings;
+    if (category.category) {
+         allListings = await Listing.find({});
+    }
+    else {
+        allListings = await Listing.find({ category: category });
+    }
     res.render("listings/index.ejs", { allListings });
 }
 

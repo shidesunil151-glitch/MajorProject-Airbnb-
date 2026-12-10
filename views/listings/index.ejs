@@ -85,12 +85,19 @@
 
 .filter:hover {
   opacity: 1;
+  scale: 1.1;
+}
+
+.filter-active{
+    opacity: 1;
+    scale: 1.1;
 }
 
 .filter p {
   font-size: 0.8rem;
   margin-bottom: 0;
 }
+
 
 
 
@@ -188,9 +195,8 @@ id="flexSwitchCheckDefault"/>
 
 <script>
     let taxSwitch = document.getElementById("flexSwitchCheckDefault");
-    let navIcon = document.getElementsByClassName("navbar-toggler-icon");
-    let filters = document.getElementById("filters");
 
+    let filter = document.getElementsByClassName("filter");
     taxSwitch.addEventListener("click" , ()=>{
         let taxinfo = document.getElementsByClassName("tax-info");
         for(info of taxinfo){
@@ -203,9 +209,35 @@ id="flexSwitchCheckDefault"/>
         }
     });
 
-   
+//    for(fil of filter){
+//     fil.addEventListener("click" , ()=>{
+//         fil.classList.add("filter-active");
+//     })
+//    }
 
-   
+for (const fil of filter) {
+    fil.addEventListener("click", () => {
+        // Remove the class from all elements first
+        for(const i of filter){
+            i.classList.remove("filter-active");
+        }
+        
+        // Add the class to the clicked element
+        fil.classList.add("filter-active");
+    });
+}
+
+   const filters = document.querySelectorAll(".filter");
+
+    filters.forEach(filter => {
+        filter.addEventListener("click", () => {
+            // Reads data-category, or falls back to the <p> text
+            const category = filter.dataset.category || filter.querySelector("p").innerText.trim();
+            
+            // Sends GET request to /listings?category=Mountains
+            window.location.href = `/listings?category=${encodeURIComponent(category)}`;
+        });
+    });
 
 
 </script>

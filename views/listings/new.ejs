@@ -43,6 +43,32 @@
           <div class="valid-feedback">image is optional</div>
         </div>
 
+        <!-- ------------------------------------------ -->
+         <div class="mb-3">
+  <label class="form-label ">Select Categories</label>
+  <div class="d-flex flex-wrap gap-2">
+    <% const categories = [
+      "Trending", "Rooms", "Iconic City", "Mountains", "Castles",
+      "Amazing Pools", "Camping", "Farms", "Arctic", "Boats", "Domes"
+    ]; %>
+
+    <% categories.forEach((cat, index) => { %>
+      <input 
+        type="checkbox" 
+        class="btn-check" 
+        name="listing[category]" 
+        id="cat-<%= index %>" 
+        value="<%= cat %>" 
+        autocomplete="off"
+      >
+      <label class="btn btn-outline-dark btn-sm rounded-pill px-3" for="cat-<%= index %>">
+        <%= cat %>
+      </label>
+    <% }) %>
+  </div>
+  <div class="form-text">You can select one or more categories.</div>
+</div>
+
         <div class="mb-3">
           <label for="price" class="form-label">Price</label>
           <input
